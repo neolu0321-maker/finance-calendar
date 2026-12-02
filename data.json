@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T17:47:43.710801+08:00",
+  "generated_at": "2026-12-03T00:39:46.201177+08:00",
   "source": "github-actions",
   "wisdom": [
     {
-      "quote": "如果知道我會死在哪裡，我將永遠不去那個地方。",
-      "author": "查理·蒙格",
-      "explanation": "投資要學會逆向思考，先評估可能面臨的重大風險與失敗原因，並全力避免犯下致命錯誤，成功自然隨之而來。",
-      "reminder": "在充滿波動與誘惑的市場中，請永遠將風險控制放在獲利想像之前，確保自己永遠不會被掃地出局。",
-      "date": "2026-12-01"
+      "quote": "別人貪婪時我恐懼，別人恐懼時我貪婪。",
+      "author": "華倫·巴菲特",
+      "explanation": "當市場過度狂熱、群眾不計代價搶進時，往往預示著高風險與泡沫；反之，當所有人陷入極度恐慌、資產被盲目拋售時，往往才是以划算價格買入優質資產的最佳時機。",
+      "reminder": "面對市場情緒劇烈波動時，請務必保持理性獨立思考，恪守投資紀律與風險控管。",
+      "date": "2026-12-03"
     }
   ],
   "activities": [
@@ -155,6 +155,17 @@
       "organizer": ""
     },
     {
+      "event_date": "2027-03-05",
+      "end_date": "2027-03-05",
+      "title": "2027國家兩廳院-目擊者：看戲大隊 第一季 保證金繳交",
+      "category": "文化中心活動",
+      "venue": "國家兩廳院",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (講座)",
+      "url": "https://www.opentix.life/program/2127278691775963137",
+      "organizer": ""
+    },
+    {
       "event_date": "2027-02-28",
       "end_date": "2027-02-28",
       "title": "《大河劇神曲再現》",
@@ -174,6 +185,28 @@
       "city": "臺北市",
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://www.opentix.life/program/2072957490703167489",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "title": "《瘋迷24蕭邦》PLUS橫山幸雄加碼場",
+      "category": "文化中心活動",
+      "venue": "衛武營國家藝術文化中心表演廳",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2092545579254595585",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-02-20",
+      "end_date": "2027-02-21",
+      "title": "《瘋迷24蕭邦》",
+      "category": "文化中心活動",
+      "venue": "衛武營國家藝術文化中心音樂廳",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2089992529550589953",
       "organizer": ""
     },
     {
@@ -223,12 +256,34 @@
     {
       "event_date": "2027-01-29",
       "end_date": "2027-01-29",
+      "title": "2027國際大師鋼琴藝術節大師系列—海老彰子鋼琴獨奏會",
+      "category": "文化中心活動",
+      "venue": "衛武營國家藝術文化中心表演廳",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2089559719403778048",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-29",
+      "end_date": "2027-01-29",
       "title": "揮出精彩-第十屆陽光台北冬季指揮營成果發表",
       "category": "文化中心活動",
       "venue": "臺北市中山堂光復廳",
       "city": "臺北市",
       "summary": "文化部開放資料 (講座)",
       "url": "https://www.opentix.life/program/2122519378665308161",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-25",
+      "end_date": "2027-01-25",
+      "title": "2027國際大師鋼琴藝術節大師系列—莊雅斐鋼琴獨奏會",
+      "category": "文化中心活動",
+      "venue": "衛武營國家藝術文化中心音樂廳",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2089644197911773184",
       "organizer": ""
     },
     {
@@ -372,6 +427,17 @@
       "city": "臺北市",
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://www.opentix.life/program/2073781841937625089",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "title": "2027 北藝嚴選——玩家馬拉松",
+      "category": "美術館展覽",
+      "venue": "臺北表演藝術中心 球劇場",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (講座)",
+      "url": "https://www.opentix.life/program/2122593635530641409",
       "organizer": ""
     },
     {
@@ -527,6 +593,17 @@
       "summary": "文化部開放資料 (講座)",
       "url": "https://www.facebook.com/yuanlinlibrary",
       "organizer": "(中華民國)員林市立圖書館"
+    },
+    {
+      "event_date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "2027北藝生活｜《來吧！股東》年度餐敘",
+      "category": "美術館展覽",
+      "venue": "臺北表演藝術中心 11樓排練場1",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (講座)",
+      "url": "https://www.opentix.life/program/2122183038318268417",
+      "organizer": ""
     },
     {
       "event_date": "2026-12-26",
@@ -1157,6 +1234,17 @@
     },
     {
       "event_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "title": "東西古今．四方遊藝—大鍵琴與絲竹之藝響世界",
+      "category": "文化中心活動",
+      "venue": "臺中國家歌劇院小劇場",
+      "city": "臺中市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2089646348479619073",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-06",
       "end_date": "2026-12-20",
       "title": "2026年12月【員林市立圖書館-說故事活動】共2場",
       "category": "圖書館講座",
@@ -1431,72 +1519,6 @@
       "organizer": ""
     },
     {
-      "event_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "title": "【2026 TSO 首席指揮】里柏瑞契、喬瑟芙維琪與TSO",
-      "category": "文化中心活動",
-      "venue": "臺北市中山堂中正廳",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/1992891801301155841",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "title": "威斯培衛大提琴獨奏會",
-      "category": "文化中心活動",
-      "venue": "國家音樂廳",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2089194355117297665",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "title": "2026蕾蒂合唱團年度音樂會",
-      "category": "文化中心活動",
-      "venue": "衛武營國家藝術文化中心表演廳",
-      "city": "高雄市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1EWB2W4",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "title": "魯特琴與歌曲，紀念道蘭逝世400週年",
-      "category": "文化中心活動",
-      "venue": "國立陽明交通大學演藝廳",
-      "city": "陽明交",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://arts.nycu.edu.tw/john-dowlands-400th-death-anniversary/",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "title": "東西古今．四方遊藝—大鍵琴與絲竹之藝響世界",
-      "category": "文化中心活動",
-      "venue": "國家兩廳院演奏廳",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2089646348479619073",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "title": "【兩廳院會員專屬-演後會客室】2026秋天藝術節 After Party",
-      "category": "文化中心活動",
-      "venue": "國家戲劇院四樓交誼廳",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://www.opentix.life/program/2121129471923240961",
-      "organizer": ""
-    },
-    {
       "event_date": "2026-11-11",
       "end_date": "2026-12-31",
       "title": "temavelak 接手－承傳排灣族雙管口、鼻笛藝術行動展",
@@ -1638,28 +1660,6 @@
       "summary": "文化部開放資料 (講座)",
       "url": "https://reurl.cc/YDl4l0；https://reurl.cc/Wb4AdL",
       "organizer": "(中華民國)翁啟耀"
-    },
-    {
-      "event_date": "2026-03-01",
-      "end_date": "2026-12-20",
-      "title": "英文小學堂",
-      "category": "圖書館講座",
-      "venue": "欣榮紀念圖書館暨玉蘭文化會館",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (講座)",
-      "url": "http://www.hsinrong.org",
-      "organizer": "(中華民國)汪宥穎"
-    },
-    {
-      "event_date": "2026-01-29",
-      "end_date": "2026-12-31",
-      "title": "大英博物館鉅獻《埃及之王：法老》",
-      "category": "博物館活動",
-      "venue": "臺南市奇美博物館",
-      "city": "臺南市",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.chimeimuseum.org/special-exhibition/68a68f0a422a6/68a68fa1d1a3b",
-      "organizer": "(中華民國)奇美博物館;(英國)大英博物館"
     }
   ],
   "events": [
