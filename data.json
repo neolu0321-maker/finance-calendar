@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T18:35:28.623601+08:00",
+  "generated_at": "2026-12-05T10:49:46.094643+08:00",
   "source": "github-actions",
   "wisdom": [
     {
-      "quote": "小狗跑在主人前面，最後還是會回到主人身邊。",
-      "author": "科斯托蘭尼",
-      "explanation": "小狗代表股市價格，主人代表經濟基本面。短期內股價會因市場情緒過度擴張或收縮而偏離價值，但長期來看，價格必然回歸經濟與企業的真實價值。",
-      "reminder": "切忌在股市行情熱絡時盲目追高，多關注企業基本面與實質價值，才能在市場情緒波動中保持理性。",
-      "date": "2026-12-04"
+      "quote": "賺大錢靠的不是想法，而是坐著不動。",
+      "author": "傑西·李佛摩",
+      "explanation": "市場中的巨額利潤並非來自於頻繁的操作或頻繁預測，而是來自於看準大趨勢後的耐心堅守與陪伴。",
+      "reminder": "切勿因一時的市場噪音或微小波動而頻繁進出，給予正確的投資策略與趨勢發酵的時間。",
+      "date": "2026-12-05"
     }
   ],
   "activities": [
@@ -795,6 +795,17 @@
     {
       "event_date": "2026-12-19",
       "end_date": "2026-12-19",
+      "title": "聽聽 彈談XX～至尊巴赫「舞韻」",
+      "category": "文化中心活動",
+      "venue": "國家兩廳院演奏廳",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2043639453032493057",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-19",
+      "end_date": "2026-12-19",
       "title": "《溯音．續章》許常惠逝世二十五週年紀念音樂會",
       "category": "文化中心活動",
       "venue": "國家音樂廳",
@@ -1235,6 +1246,28 @@
     {
       "event_date": "2026-12-06",
       "end_date": "2026-12-06",
+      "title": "巴洛克獨奏家樂團《倫敦巴赫》",
+      "category": "文化中心活動",
+      "venue": "衛武營國家藝術文化中心表演廳",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2010907685806804993",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "title": "安德烈亞・范佐 Intimacy Vol.2 鋼琴演奏會台灣站",
+      "category": "文化中心活動",
+      "venue": "國立高雄師範大學活動中心演藝廳",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1COVZN7",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-06",
+      "end_date": "2026-12-06",
       "title": "《跨世代之音》—傳承．協奏．初響",
       "category": "文化中心活動",
       "venue": "臺灣戲曲中心大表演廳",
@@ -1378,6 +1411,17 @@
     {
       "event_date": "2026-12-05",
       "end_date": "2026-12-05",
+      "title": "鑫夕時分",
+      "category": "文化中心活動",
+      "venue": "高雄市文化中心至善廳",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2087101890235482113",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-05",
+      "end_date": "2026-12-05",
       "title": "2026年12月【和美鎮立圖書館-歡樂溫馨說故事活動】",
       "category": "圖書館講座",
       "venue": "彰化縣和美鎮立圖書館",
@@ -1473,61 +1517,6 @@
       "summary": "文化部開放資料 (講座)",
       "url": "https://www.accupass.com/event/2610200842418047807890",
       "organizer": ""
-    },
-    {
-      "event_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "title": "巴洛克獨奏家樂團《倫敦巴赫》",
-      "category": "文化中心活動",
-      "venue": "臺中國家歌劇院小劇場",
-      "city": "臺中市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2010907685806804993",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "title": "聽聽 彈談XX～至尊巴赫「舞韻」",
-      "category": "文化中心活動",
-      "venue": "衛武營國家藝術文化中心表演廳",
-      "city": "高雄市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2043639453032493057",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "title": "安德烈亞・范佐 Intimacy Vol.2 鋼琴演奏會台灣站",
-      "category": "文化中心活動",
-      "venue": "臺北市政大樓親子劇場",
-      "city": "台北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1COVZN7",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "title": "古典音樂台FM 97.7 跨越30致敬不朽 — 威斯培衛獨奏會",
-      "category": "文化中心活動",
-      "venue": "臺中國家歌劇院中劇院",
-      "city": "臺中市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2089596437878657025",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "title": "12月我們的文學夢：陳淑瑤",
-      "category": "文化中心活動",
-      "venue": "紀州庵文學森林",
-      "city": "中正區",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://kishuan.org.tw/activity_detail1918.htm",
-      "organizer": "紀州庵文學森林"
     },
     {
       "event_date": "2026-11-11",
@@ -1660,6 +1649,17 @@
       "summary": "文化部開放資料 (親子與綜合)",
       "url": "https://ctwm-ma.oen.tw/events/3AYqUzBrLbLitUvMKo8UX22oafh",
       "organizer": "(中華民國)中台世界博物館"
+    },
+    {
+      "event_date": "2026-03-06",
+      "end_date": "2026-12-18",
+      "title": "【中市圖沙鹿深波分館】書藝讀書會—書法研習",
+      "category": "圖書館講座",
+      "venue": "臺中市立圖書館沙鹿深波分館",
+      "city": "臺中市",
+      "summary": "文化部開放資料 (講座)",
+      "url": "https://reurl.cc/YDl4l0；https://reurl.cc/Wb4AdL",
+      "organizer": "(中華民國)翁啟耀"
     }
   ],
   "events": [
