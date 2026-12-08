@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T10:22:45.509192+08:00",
+  "generated_at": "2026-12-08T15:01:21.032970+08:00",
   "source": "github-actions",
   "wisdom": [
     {
       "quote": "反過來想，總是反過來想。",
       "author": "查理·蒙格",
-      "explanation": "投資時不要只思考如何獲利，更要思考如何避免失敗與毀滅性的損失。",
-      "reminder": "在市場熱絡時，先問自己最壞的情況是什麼，控管風險永遠優先於追求報酬。",
-      "date": "2026-12-07"
+      "explanation": "在思考投資策略時，與其試圖找出賺大錢的方法，不如先思考哪些行為會導致毀滅性的虧損，並全力避免它們。",
+      "reminder": "市場波動時，切勿盲目跟風，先評估極端狀況下的風險承受度再做決策。",
+      "date": "2026-12-08"
     }
   ],
   "activities": [
@@ -749,6 +749,17 @@
       "organizer": ""
     },
     {
+      "event_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "title": "一個只有女人的家：如榕樹般的母女的連結（蘇是 ╳ 郝妮爾）",
+      "category": "文化中心活動",
+      "venue": "線上活動",
+      "city": "線上活",
+      "summary": "文化部開放資料 (講座)",
+      "url": "https://meet.google.com/nna-odmk-ggf",
+      "organizer": ""
+    },
+    {
       "event_date": "2026-12-20",
       "end_date": "2026-12-20",
       "title": "2026卦山天空音樂會：彰化青年管樂團《冬日聖誕經典》",
@@ -1378,6 +1389,17 @@
     {
       "event_date": "2026-12-08",
       "end_date": "2026-12-08",
+      "title": "韶光八秩──臺師大音樂系創系80週年音樂會",
+      "category": "文化中心活動",
+      "venue": "國家音樂廳",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2087079903211335680",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-08",
+      "end_date": "2026-12-08",
       "title": "2026戲劇獎人物講座｜女王的聆聽：導演與聲音之間",
       "category": "美術館展覽",
       "venue": "臺北表演藝術中心 11樓排練場2",
@@ -1395,17 +1417,6 @@
       "city": "臺北市",
       "summary": "文化部開放資料 (講座)",
       "url": "https://www.opentix.life/program/2117905424808775681",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "title": "安德烈亞・范佐 Intimacy Vol.2 鋼琴演奏會台灣站",
-      "category": "文化中心活動",
-      "venue": "臺中國家歌劇院 中劇院",
-      "city": "臺中市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1COVZN7",
       "organizer": ""
     },
     {
@@ -1649,17 +1660,6 @@
       "summary": "文化部開放資料 (講座)",
       "url": "https://www.facebook.com/NLPICH",
       "organizer": "(中華民國)國際演講會第67地區"
-    },
-    {
-      "event_date": "2026-01-06",
-      "end_date": "2026-12-29",
-      "title": "英語讀書會(27場)",
-      "category": "圖書館講座",
-      "venue": "臺中市立圖書館梧棲分館",
-      "city": "臺中市",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://reurl.cc/K2xvmM",
-      "organizer": "(中華民國)蔡惠茹"
     }
   ],
   "events": [
@@ -1669,7 +1669,7 @@
       "category": "總經"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "title": "美國 CPI 發布 (預估)",
       "category": "CPI"
     },
