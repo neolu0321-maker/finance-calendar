@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T15:01:21.032970+08:00",
+  "generated_at": "2026-12-09T13:23:50.555095+08:00",
   "source": "github-actions",
   "wisdom": [
     {
-      "quote": "反過來想，總是反過來想。",
-      "author": "查理·蒙格",
-      "explanation": "在思考投資策略時，與其試圖找出賺大錢的方法，不如先思考哪些行為會導致毀滅性的虧損，並全力避免它們。",
-      "reminder": "市場波動時，切勿盲目跟風，先評估極端狀況下的風險承受度再做決策。",
-      "date": "2026-12-08"
+      "quote": "在別人貪婪時恐懼，在別人恐懼時貪婪。",
+      "author": "華倫·巴菲特 (Warren Buffett)",
+      "explanation": "當市場一片樂觀、大眾爭相搶進時，資產價格往往已過度膨脹，此時應保持警覺；相反地，當極度恐慌引發無差別拋售時，才是優質資產出現罕見特價的最佳買點。",
+      "reminder": "逆向思考不等於盲目作對，必須建立在深入研究與確定安全邊際的前提下，才能克服人性恐懼並獲得超額回報。",
+      "date": "2026-12-09"
     }
   ],
   "activities": [
@@ -64,6 +64,17 @@
       "city": "臺中市",
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://www.opentix.life/program/2079445395087454209",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-05-08",
+      "end_date": "2027-05-08",
+      "title": "【幕名而來】2027TIFA 提亞戈．羅提吉斯《心際效應》節目導覽",
+      "category": "文化中心活動",
+      "venue": "國家戲劇院",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (講座)",
+      "url": "https://www.opentix.life/program/2127665142188720129",
       "organizer": ""
     },
     {
@@ -163,6 +174,17 @@
       "city": "臺北市",
       "summary": "文化部開放資料 (講座)",
       "url": "https://www.opentix.life/program/2127278691775963137",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-03-03",
+      "end_date": "2027-03-03",
+      "title": "【幕名而來】2027TIFA 莉亞．羅提吉斯《萬物皆靈》節目導覽",
+      "category": "文化中心活動",
+      "venue": "國家戲劇院",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (講座)",
+      "url": "https://www.opentix.life/program/2127659912860512257",
       "organizer": ""
     },
     {
@@ -724,6 +746,17 @@
       "city": "高雄市",
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1E0CIOY",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "title": "《台語歌劇—行出性命的光》台灣首位女醫師蔡阿信的生命之歌",
+      "category": "文化中心活動",
+      "venue": "衛武營國家藝術文化中心歌劇院",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2100157616404054017",
       "organizer": ""
     },
     {
@@ -1378,45 +1411,23 @@
     {
       "event_date": "2026-12-09",
       "end_date": "2026-12-09",
-      "title": "古儒吉大師課程 – 萬變中，喚醒不變的力量",
-      "category": "文化中心活動",
-      "venue": "台北國際會議中心大會堂",
-      "city": "台北市",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IDBXKY",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "title": "韶光八秩──臺師大音樂系創系80週年音樂會",
-      "category": "文化中心活動",
-      "venue": "國家音樂廳",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2087079903211335680",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "title": "2026戲劇獎人物講座｜女王的聆聽：導演與聲音之間",
-      "category": "美術館展覽",
-      "venue": "臺北表演藝術中心 11樓排練場2",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://www.opentix.life/program/2113604801189875713",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-08",
-      "end_date": "2026-12-08",
       "title": "2026兩廳院會員歲末派對特別企畫《廳院夢紅樓》",
       "category": "文化中心活動",
       "venue": "國家戲劇院",
       "city": "臺北市",
       "summary": "文化部開放資料 (講座)",
       "url": "https://www.opentix.life/program/2117905424808775681",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "title": "古儒吉大師課程 – 萬變中，喚醒不變的力量",
+      "category": "文化中心活動",
+      "venue": "台北國際會議中心大會堂",
+      "city": "台北市",
+      "summary": "文化部開放資料 (講座)",
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IDBXKY",
       "organizer": ""
     },
     {
@@ -1451,17 +1462,6 @@
       "summary": "文化部開放資料 (親子與綜合)",
       "url": "https://theme.ia.gov.tw/iaBike/index.aspx",
       "organizer": ""
-    },
-    {
-      "event_date": "2026-09-01",
-      "end_date": "2026-12-08",
-      "title": "建築版『穿著Prada的惡魔』Zaha Hadid特輯",
-      "category": "文化中心活動",
-      "venue": "新月藝文",
-      "city": "中山區",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://artfocus.com.tw/?,1300",
-      "organizer": "新月藝文"
     },
     {
       "event_date": "2026-07-24",
