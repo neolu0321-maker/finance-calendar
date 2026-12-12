@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T18:49:53.850227+08:00",
+  "generated_at": "2026-12-12T18:54:43.149437+08:00",
   "source": "github-actions",
   "wisdom": [
     {
       "quote": "反過來想，總是反過來想。",
       "author": "查理·蒙格",
-      "explanation": "在面對複雜的金融市場時，與其窮盡心力研究「如何一夕暴富」，不如先列出所有「會導致破產的愚蠢行為」並嚴格避免。排除錯誤，成功的機率自然大幅提升。",
-      "reminder": "投資決策前，請務必先評估下行風險與系統性衝擊，保持理性與耐心。",
-      "date": "2026-12-11"
+      "explanation": "思考問題時，除了想著如何成功，更要想如何避免失敗；想要在投資中獲利，先想清楚有哪些坑會讓你破產並全力避開。",
+      "reminder": "在做任何投資決定前，先列出可能導致虧損的壞習慣與極端情境，能夠守住資本，獲利自然會隨之而來。",
+      "date": "2026-12-12"
     }
   ],
   "activities": [
@@ -366,6 +366,17 @@
     {
       "event_date": "2027-01-17",
       "end_date": "2027-01-17",
+      "title": "《好年》新年音樂會",
+      "category": "美術館展覽",
+      "venue": "大東文化藝術中心",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2100525514221658113",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-17",
+      "end_date": "2027-01-17",
       "title": "今天換你應援 CHEER FOR ME K-CHEER IDOL FESTIVAL 活動限定周邊商品",
       "category": "文化中心活動",
       "venue": "WESTAR",
@@ -509,6 +520,17 @@
     {
       "event_date": "2027-01-02",
       "end_date": "2027-01-02",
+      "title": "狂美《璀璨經典百老匯》交響音樂會-2027震撼再現",
+      "category": "文化中心活動",
+      "venue": "國家音樂廳",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2099675200914427904",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-02",
+      "end_date": "2027-01-02",
       "title": "2027 北藝嚴選——玩家馬拉松",
       "category": "美術館展覽",
       "venue": "臺北表演藝術中心 球劇場",
@@ -630,6 +652,17 @@
     {
       "event_date": "2026-12-27",
       "end_date": "2026-12-27",
+      "title": "十方樂集30週年特別企劃：系列音樂會&講座",
+      "category": "文化中心活動",
+      "venue": "十方樂集音樂劇場",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2037052180295278593",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-27",
+      "end_date": "2026-12-27",
       "title": "2026南風音樂節x演藝廳十週年-輕歌劇 《蝙蝠》",
       "category": "文化中心活動",
       "venue": "屏東演藝廳音樂廳",
@@ -669,6 +702,39 @@
       "city": "苗栗縣",
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://www.opentix.life/program/2095047956513107969",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "男高音 王 典 首演30週年音樂會",
+      "category": "文化中心活動",
+      "venue": "國家兩廳院演奏廳",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2098262069682810881",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "《浮光極舞》雅頌合奏團第47季定期音樂會",
+      "category": "文化中心活動",
+      "venue": "功學社音樂廳",
+      "city": "新北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2101878403670052865",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "醫聲無界系列－跨越想像的弦樂旅程",
+      "category": "文化中心活動",
+      "venue": "衛武營國家藝術文化中心表演廳",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2104825705148162048",
       "organizer": ""
     },
     {
@@ -823,6 +889,17 @@
       "city": "線上活",
       "summary": "文化部開放資料 (講座)",
       "url": "https://meet.google.com/nna-odmk-ggf",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "title": "《風笙 SS Project》薩克斯風Ｘ笙音樂會",
+      "category": "文化中心活動",
+      "venue": "國家兩廳院演奏廳",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2102298802570960896",
       "organizer": ""
     },
     {
@@ -1026,6 +1103,17 @@
     {
       "event_date": "2026-12-18",
       "end_date": "2026-12-18",
+      "title": "《北境追憶》謝孟軒大提琴獨奏會",
+      "category": "文化中心活動",
+      "venue": "衛武營國家藝術文化中心表演廳",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2102937943479726081",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-18",
+      "end_date": "2026-12-18",
       "title": "2026 TPAC 音樂劇人才培訓計畫──導演與編舞實驗室 分享會",
       "category": "美術館展覽",
       "venue": "臺北表演藝術中心 2樓太陽廳東南角",
@@ -1202,6 +1290,17 @@
     {
       "event_date": "2026-12-13",
       "end_date": "2026-12-13",
+      "title": "狂美親子音樂劇場《聖誕危機》",
+      "category": "文化中心活動",
+      "venue": "臺北市政大樓親子劇場",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2088199390794928129",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-13",
+      "end_date": "2026-12-13",
       "title": "絕美蕭邦 ～ 林瑋祺2026鋼琴獨奏會",
       "category": "文化中心活動",
       "venue": "國家兩廳院演奏廳",
@@ -1257,67 +1356,12 @@
     {
       "event_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "title": "十方樂集30週年特別企劃：系列音樂會&講座",
-      "category": "文化中心活動",
-      "venue": "十方樂集音樂劇場",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2037052180295278593",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "title": "NSO室內樂《舞動．新世紀》",
-      "category": "文化中心活動",
-      "venue": "國家兩廳院演奏廳",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2074066887327637505",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "title": "《光影與詩》馬利歐．凡薩戈、安德烈．古寧與NSO",
-      "category": "文化中心活動",
-      "venue": "苗北藝文中心演藝廳",
-      "city": "苗栗縣",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2074403922534002689",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "title": "NTSO簡文彬，樫本大進與國臺交",
-      "category": "文化中心活動",
-      "venue": "國家音樂廳",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2079139102634627073",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-12",
-      "end_date": "2026-12-12",
       "title": "南美洲列車：來到台灣的節奏",
       "category": "文化中心活動",
       "venue": "臺中國家歌劇院小劇場",
       "city": "臺中市",
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://www.opentix.life/program/2080669466082271233",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "title": "狂美親子音樂劇場《聖誕危機》",
-      "category": "文化中心活動",
-      "venue": "臺北市政大樓親子劇場",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2088199390794928129",
       "organizer": ""
     },
     {
@@ -1340,83 +1384,6 @@
       "city": "新北市",
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://www.opentix.life/program/2096886851738198017",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "title": "【站在玉山擁抱藝術】藝文講座-從文物修復的角度看《共生之華》",
-      "category": "文化中心活動",
-      "venue": "從文物修復的角度看《共生之華》",
-      "city": "敦化北",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://event.esunbank.com.tw/mkt/foundation/twart/index.html",
-      "organizer": "張元鳳教授"
-    },
-    {
-      "event_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "title": "【講座】文字轉生：我愛過的改編與〈雲在兩千米〉的改編",
-      "category": "文化中心活動",
-      "venue": "國家電影及視聽文化中心 一樓多功能室",
-      "city": "新北市",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://www.opentix.life/program/2118524787731406848",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "title": "【2026 TSO 首席指揮】里柏瑞契、安德佐夫斯基與TSO",
-      "category": "文化中心活動",
-      "venue": "國家音樂廳",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/1992893712205377537",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "title": "維也納銅管樂團《LIVE》2026台灣巡演- 2026苗北藝術節",
-      "category": "文化中心活動",
-      "venue": "苗北藝文中心演藝廳",
-      "city": "苗栗縣",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2076489805923938305",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "title": "《縱貫線嘉年華》ABO Fusion弦樂四重奏的黑白狂想",
-      "category": "文化中心活動",
-      "venue": "衛武營國家藝術文化中心表演廳",
-      "city": "高雄市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2092148722984304640",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "title": "2026胡志瑋長笛獨奏會",
-      "category": "文化中心活動",
-      "venue": "國家兩廳院演奏廳",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2092166103181836289",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "title": "2026戲劇獎人物講座｜劇本生長的縫隙——從LAB到舞臺的劇本孵育",
-      "category": "美術館展覽",
-      "venue": "臺北表演藝術中心 11樓排練場1",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://www.opentix.life/program/2114920985226969089",
       "organizer": ""
     },
     {
@@ -1660,6 +1627,39 @@
       "summary": "文化部開放資料 (講座)",
       "url": "https://reurl.cc/K2xvmM",
       "organizer": "(中華民國)蔡惠茹"
+    },
+    {
+      "event_date": "2026-01-04",
+      "end_date": "2026-12-20",
+      "title": "2026玉山國家公園與鄰共好系列-東埔地區導覽解說教育活動（24場次）",
+      "category": "文化中心活動",
+      "venue": "信義鄉（南投縣）=",
+      "city": "南投縣",
+      "summary": "文化部開放資料 (講座)",
+      "url": "https://www.taiwan.nps.gov.tw/home/zh-tw.html",
+      "organizer": "(中華民國)玉山國家公園管理處"
+    },
+    {
+      "event_date": "2026-01-03",
+      "end_date": "2026-12-26",
+      "title": "電影小說讀書會",
+      "category": "圖書館講座",
+      "venue": "欣榮紀念圖書館暨玉蘭文化會館",
+      "city": "南投縣",
+      "summary": "文化部開放資料 (講座)",
+      "url": "http://www.hsinrong.org/",
+      "organizer": "(中華民國)林盈銓"
+    },
+    {
+      "event_date": "2026-01-02",
+      "end_date": "2026-12-31",
+      "title": "彰化縣歷史建築-埔心羅厝天主堂文物館",
+      "category": "文化中心活動",
+      "venue": "埔心鄉（彰化縣）=",
+      "city": "彰化縣",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://culture.bocach.gov.tw/portfolio/",
+      "organizer": "(中華民國)羅厝天主堂文物館"
     }
   ],
   "events": [
@@ -1669,7 +1669,7 @@
       "category": "總經"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-10",
       "title": "美國 CPI 發布 (預估)",
       "category": "CPI"
     },
