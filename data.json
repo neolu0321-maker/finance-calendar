@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T17:00:37.504503+08:00",
+  "generated_at": "2026-12-14T17:25:24.116223+08:00",
   "source": "github-actions",
   "wisdom": [
     {
-      "quote": "反過來想，總是反過來想。",
-      "author": "查理·蒙格",
-      "explanation": "想要在投資與人生中取得成功，最有效的方法往往不是思考如何賺大錢，而是先找出所有會導致慘敗的原因，並刻意避開它們。",
-      "reminder": "面對劇烈波動的總體經濟環境，先想想最糟糕的狀況是什麼，控管好資金風險與槓桿，遠比盲目追逐高收益更加重要。",
-      "date": "2026-12-13"
+      "date": "2026-12-14",
+      "quote": "等待 AI 靈感中...",
+      "author": "系統",
+      "explanation": "錯誤代碼: 504 Deadline expired before operation could complete.",
+      "reminder": "請稍後重試"
     }
   ],
   "activities": [
@@ -784,6 +784,28 @@
     {
       "event_date": "2026-12-27",
       "end_date": "2026-12-27",
+      "title": "樂趣音樂盒II-夢幻的魔法時刻",
+      "category": "文化中心活動",
+      "venue": "苗北藝文中心實驗劇場",
+      "city": "苗栗縣",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2102320948069896193",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "「拾」品樂十週年音樂會",
+      "category": "文化中心活動",
+      "venue": "高雄市音樂館演奏廳",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GIUBEO",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-27",
+      "end_date": "2026-12-27",
       "title": "2026年12月【員林市立圖書館-閩南語真趣味】",
       "category": "圖書館講座",
       "venue": "彰化縣員林市立圖書館",
@@ -834,6 +856,17 @@
       "city": "嘉義縣",
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://www.opentix.life/program/2087465758874710017",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "title": "KCWO Brass-銅管的魅力",
+      "category": "文化中心活動",
+      "venue": "衛武營國家藝術文化中心表演廳",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2102682494419701761",
       "organizer": ""
     },
     {
@@ -1032,6 +1065,17 @@
       "city": "臺北市",
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://www.opentix.life/program/2087478134856527873",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "title": "《天方夜譚》許慈娪2026中提琴獨奏會",
+      "category": "文化中心活動",
+      "venue": "涴莎藝術展演中心-藝術館A",
+      "city": "臺南市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2105592444607442945",
       "organizer": ""
     },
     {
@@ -1268,6 +1312,17 @@
     {
       "event_date": "2026-12-15",
       "end_date": "2026-12-15",
+      "title": "潘昱同鋼琴獨奏會",
+      "category": "文化中心活動",
+      "venue": "國家兩廳院演奏廳",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2102965715002503169",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-15",
+      "end_date": "2026-12-15",
       "title": "2026戲劇獎人物講座｜燈光與舞臺的相愛相殺",
       "category": "美術館展覽",
       "venue": "臺北表演藝術中心 11樓排練場1",
@@ -1296,61 +1351,6 @@
       "city": "臺中市",
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://www.opentix.life/program/2101925846912507905",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "title": "2026風動室內樂團《無限》ACG電玩動漫音樂會",
-      "category": "美術館展覽",
-      "venue": "臺北表演藝術中心 大劇院",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/1955916913608867841",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "title": "南美洲列車：來到台灣的節奏",
-      "category": "文化中心活動",
-      "venue": "臺中國家歌劇院小劇場",
-      "city": "臺中市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2080669466082271233",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "title": "絕美蕭邦 ～ 林瑋祺2026鋼琴獨奏會",
-      "category": "文化中心活動",
-      "venue": "國家兩廳院演奏廳",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2093894064069353473",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "title": "2026  VoxUnity International Choral Festival 沃！國際合唱音樂節",
-      "category": "文化中心活動",
-      "venue": "新北市藝文中心演藝廳",
-      "city": "新北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2096886851738198017",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "title": "《古典・當代・跨界》尤里·凱恩 與 新藝術管弦樂團",
-      "category": "文化中心活動",
-      "venue": "誠品表演廳",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2099373541972262913",
       "organizer": ""
     },
     {
@@ -1451,17 +1451,6 @@
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://reurl.cc/M3QzNL",
       "organizer": "(中華民國)西伯米達部落樂團"
-    },
-    {
-      "event_date": "2026-06-06",
-      "end_date": "2026-12-13",
-      "title": "2026玉山國家公園6-12月漫遊東埔生態講座（30場次）",
-      "category": "文化中心活動",
-      "venue": "信義鄉（南投縣）=",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://www.facebook.com/YuShanNationalPark",
-      "organizer": "(中華民國)玉山國家公園管理處志工"
     },
     {
       "event_date": "2026-05-09",
@@ -1660,6 +1649,17 @@
       "summary": "文化部開放資料 (展覽)",
       "url": "http://www.th.gov.tw/new_index/index.php",
       "organizer": "(中華民國)國史館臺灣文獻館"
+    },
+    {
+      "event_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "title": "國史館臺灣文獻館文物大樓常設展",
+      "category": "文化中心活動",
+      "venue": "國史館臺灣文獻館",
+      "city": "南投縣",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.th.gov.tw/",
+      "organizer": "(中華民國)國史館臺灣文獻館"
     }
   ],
   "events": [
@@ -1667,11 +1667,6 @@
       "date": "2026-12-04",
       "title": "美國非農就業報告 (NFP)",
       "category": "總經"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "美國 CPI 發布 (預估)",
-      "category": "CPI"
     },
     {
       "date": "2026-12-16",
