@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T17:25:24.116223+08:00",
+  "generated_at": "2026-12-15T23:20:04.385226+08:00",
   "source": "github-actions",
   "wisdom": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "quote": "等待 AI 靈感中...",
       "author": "系統",
       "explanation": "錯誤代碼: 504 Deadline expired before operation could complete.",
@@ -45,6 +45,17 @@
       "organizer": ""
     },
     {
+      "event_date": "2027-06-05",
+      "end_date": "2027-06-05",
+      "title": "四十週年系列《呂紹嘉、葛里戈里恩與NSO》",
+      "category": "文化中心活動",
+      "venue": "國家音樂廳",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2104837761928712193",
+      "organizer": ""
+    },
+    {
       "event_date": "2027-05-22",
       "end_date": "2027-05-22",
       "title": "NTSO荷西．龐斯，黃凱珉與國臺交",
@@ -75,6 +86,17 @@
       "city": "臺北市",
       "summary": "文化部開放資料 (講座)",
       "url": "https://www.opentix.life/program/2127665142188720129",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-04-29",
+      "end_date": "2027-04-29",
+      "title": "NSO《愛與昇華》音樂會",
+      "category": "文化中心活動",
+      "venue": "國家音樂廳",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2104790804464218113",
       "organizer": ""
     },
     {
@@ -870,6 +892,17 @@
       "organizer": ""
     },
     {
+      "event_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "title": "2026大觀國際表演藝術節－國樂跨界劇場【馬嵬坡上】",
+      "category": "文化中心活動",
+      "venue": "臺藝表演廳",
+      "city": "新北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2099410607302135808",
+      "organizer": ""
+    },
+    {
       "event_date": "2026-12-25",
       "end_date": "2026-12-25",
       "title": "【2026 TSO 室內沙龍】中聲紀事",
@@ -955,6 +988,17 @@
       "city": "高雄市",
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://www.opentix.life/program/2102280971281862657",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "title": "潘昱同鋼琴獨奏會",
+      "category": "文化中心活動",
+      "venue": "衛武營國家藝術文化中心表演廳",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2102965715002503169",
       "organizer": ""
     },
     {
@@ -1299,61 +1343,6 @@
       "organizer": ""
     },
     {
-      "event_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "title": "交響樂的天空XII 琴的魔手",
-      "category": "文化中心活動",
-      "venue": "衛武營國家藝術文化中心音樂廳",
-      "city": "高雄市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2092559448512712705",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "title": "潘昱同鋼琴獨奏會",
-      "category": "文化中心活動",
-      "venue": "國家兩廳院演奏廳",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2102965715002503169",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "title": "2026戲劇獎人物講座｜燈光與舞臺的相愛相殺",
-      "category": "美術館展覽",
-      "venue": "臺北表演藝術中心 11樓排練場1",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://www.opentix.life/program/2114922099559882753",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "title": "臺灣國際吉他藝術節2026「世紀新星 II」",
-      "category": "文化中心活動",
-      "venue": "國家兩廳院演奏廳",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2095692054400499713",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "title": "彌賽亞：永不止息的樂章",
-      "category": "文化中心活動",
-      "venue": "臺中國家歌劇院中劇院",
-      "city": "臺中市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2101925846912507905",
-      "organizer": ""
-    },
-    {
       "event_date": "2026-12-06",
       "end_date": "2026-12-20",
       "title": "2026年12月【員林市立圖書館-說故事活動】共2場",
@@ -1660,6 +1649,17 @@
       "summary": "文化部開放資料 (展覽)",
       "url": "https://www.th.gov.tw/",
       "organizer": "(中華民國)國史館臺灣文獻館"
+    },
+    {
+      "event_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "title": "第三特展室（兒童館）：客庄遊樂去－探索客庄生活智慧及節慶生活",
+      "category": "文化中心活動",
+      "venue": "臺灣客家文化館（客家委員會客家文化發展中心）",
+      "city": "苗栗縣",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://thcdc.hakka.gov.tw/1241/1258/7372/8011/post",
+      "organizer": "(中華民國)客家委員會客家文化發展中心"
     }
   ],
   "events": [
