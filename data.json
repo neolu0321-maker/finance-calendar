@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T23:20:04.385226+08:00",
+  "generated_at": "2026-12-16T17:28:01.866870+08:00",
   "source": "github-actions",
   "wisdom": [
     {
-      "date": "2026-12-15",
-      "quote": "等待 AI 靈感中...",
-      "author": "系統",
-      "explanation": "錯誤代碼: 504 Deadline expired before operation could complete.",
-      "reminder": "請稍後重試"
+      "quote": "反過來想，總是反過來想。",
+      "author": "查理·蒙格 (Charlie Munger)",
+      "explanation": "在思考投資策略與評估標的前，與其耗費心力研究如何獲勝，不如先逆向思考如何避免失敗與愚蠢的錯誤。",
+      "reminder": "進入市場前，請務必先評估最壞情況與潛在虧損，優先確保資金安全與存活率，而非盲目追逐高額報酬。",
+      "date": "2026-12-16"
     }
   ],
   "activities": [
@@ -42,6 +42,17 @@
       "city": "高雄市",
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://www.opentix.life/program/2078514533891313664",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-06-06",
+      "end_date": "2027-06-06",
+      "title": "四十週年系列《呂紹嘉、葛里戈里恩與NSO》（高雄場）",
+      "category": "文化中心活動",
+      "venue": "衛武營國家藝術文化中心音樂廳",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2105220410034397185",
       "organizer": ""
     },
     {
@@ -1312,17 +1323,6 @@
     {
       "event_date": "2026-12-16",
       "end_date": "2026-12-16",
-      "title": "2026屏東演藝廳『消失的密室』管風琴室導覽",
-      "category": "文化中心活動",
-      "venue": "屏東演藝廳音樂廳",
-      "city": "屏東縣",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/1998231506403491841",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-16",
-      "end_date": "2026-12-16",
       "title": "《此岸：弓弦熾舞》梁喬信與高市交小樂集",
       "category": "美術館展覽",
       "venue": "大東文化藝術中心",
@@ -1667,6 +1667,11 @@
       "date": "2026-12-04",
       "title": "美國非農就業報告 (NFP)",
       "category": "總經"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "美國 CPI 發布 (預估)",
+      "category": "CPI"
     },
     {
       "date": "2026-12-16",
