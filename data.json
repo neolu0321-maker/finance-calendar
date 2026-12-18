@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T09:44:18.742621+08:00",
+  "generated_at": "2026-12-18T08:20:30.190794+08:00",
   "source": "github-actions",
   "wisdom": [
     {
-      "quote": "小狗跑在前面，但最後還是會回到主人身邊。",
-      "author": "安德烈·科斯托蘭尼",
-      "explanation": "經濟是主人，股市是小狗。股市短期內可能因為情緒或資金過度炒作而偏離基本面，但長期來看，股價最終必然會回歸實體經濟的真實價值。",
-      "reminder": "投資時切忌盲目追逐短期的市場狂熱與波動，保持理性並專注於長期資產的基本面才是長久之道。",
-      "date": "2026-12-17"
+      "quote": "反過來想，總是反過來想。",
+      "author": "查理·蒙格",
+      "explanation": "在投資與生活中，比起思考如何快速成功，更重要的是思考如何避免失敗與愚蠢的決定。避開危險，成功自然會隨之而來。",
+      "reminder": "在市場熱絡時，先想想最糟糕的情況是什麼，確保自己的資產配置能承受下行風險。",
+      "date": "2026-12-18"
     }
   ],
   "activities": [
@@ -307,17 +307,6 @@
       "summary": "文化部開放資料 (講座)",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSf-bcwQm02NoITDOZojL7xZwjljAFcIOHHHqkvMnSx_DNBZ0Q/viewform?usp=header",
       "organizer": "臺南市政府文化局"
-    },
-    {
-      "event_date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "title": "EMBA雜誌我們學堂-12月場(20261217)",
-      "category": "文化中心活動",
-      "venue": "Zoom會議室",
-      "city": "松山區",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://www.plus.emba.com.tw/%E6%88%91%E5%80%91%E5%AD%B8%E5%A0%82",
-      "organizer": ""
     },
     {
       "event_date": "2026-12-06",
