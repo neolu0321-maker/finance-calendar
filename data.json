@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T08:12:58.824785+08:00",
+  "generated_at": "2026-12-20T07:47:31.783160+08:00",
   "source": "github-actions",
   "wisdom": [
     {
-      "quote": "反過來想，總是反過來想。",
-      "author": "查理·蒙格 (Charlie Munger)",
-      "explanation": "在投資與生活中，比起思考如何快速獲得成功，先思考如何避免失敗與愚蠢的決定，往往更能幫你避開絕大多數的毀滅性災難。",
-      "reminder": "做任何投資決策前，先問問自己『這筆交易可能會因為什麼原因歸零？』，避開致命陷阱永遠是長期致勝的第一步。",
-      "date": "2026-12-19"
+      "quote": "在別人貪婪時恐懼，在別人恐懼時貪婪。",
+      "author": "巴菲特",
+      "explanation": "當市場大眾過度樂觀盲目搶購時，你應該戒慎恐懼；當大眾陷入極度恐慌不計代價拋售時，反而是精明投資人尋找優質資產撿便宜的最佳時機。",
+      "reminder": "投資應建立在客觀的價值評估之上，千萬不要被大眾短期情緒驅使而追高殺低。",
+      "date": "2026-12-20"
     }
   ],
   "activities": [
@@ -296,17 +296,6 @@
       "summary": "文化部開放資料 (講座)",
       "url": "https://neti.cc/1oa1ydo",
       "organizer": "自然保育與環境資訊基金會 環境資訊中心"
-    },
-    {
-      "event_date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "title": "《臺南文獻》系列講座-府城漫遊‧歷史與信仰的對話",
-      "category": "文化中心活動",
-      "venue": "「多桑」們的運河時光～臺南的百年漫遊",
-      "city": "東區大",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf-bcwQm02NoITDOZojL7xZwjljAFcIOHHHqkvMnSx_DNBZ0Q/viewform?usp=header",
-      "organizer": "臺南市政府文化局"
     },
     {
       "event_date": "2026-12-06",
@@ -717,17 +706,6 @@
     },
     {
       "event_date": "2026-01-01",
-      "end_date": "2026-12-19",
-      "title": "雲端上的白鷹－熊鷹特展",
-      "category": "文化中心活動",
-      "venue": "玉山國家公園管理處水里遊客中心",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.ysnp.gov.tw/",
-      "organizer": "(中華民國)台灣猛禽研究會"
-    },
-    {
-      "event_date": "2026-01-01",
       "end_date": "2026-12-31",
       "title": "「玉山大事記-認識玉山的歷史」常設展",
       "category": "文化中心活動",
@@ -1058,17 +1036,6 @@
     },
     {
       "event_date": "2026-01-01",
-      "end_date": "2026-12-19",
-      "title": "烽火船說－水下文化資產特展",
-      "category": "文化中心活動",
-      "venue": "文化部文化資產園區",
-      "city": "臺中市",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://reurl.cc/aMgGzG",
-      "organizer": "(中華民國)文化部文化資產局;(中華民國)國立科學工藝博物館"
-    },
-    {
-      "event_date": "2026-01-01",
       "end_date": "2026-12-31",
       "title": "蔡廷蘭進士第常設展",
       "category": "文化中心活動",
@@ -1220,6 +1187,17 @@
       "summary": "文化部開放資料 (展覽)",
       "url": "https://www.facebook.com/profile.php?id=100064371172026",
       "organizer": "(中華民國)荒野保護協會-台南分會各攝影家"
+    },
+    {
+      "event_date": "2026-01-01",
+      "end_date": "2026-12-20",
+      "title": "從廢棄材料到臺灣工藝——「流動：永續工藝書展」",
+      "category": "文化中心活動",
+      "venue": "國立臺灣工藝研究發展中心（臺灣工藝文化園區）",
+      "city": "南投縣",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.ntcri.gov.tw/home/zh-tw/exhibition",
+      "organizer": "(中華民國)國立臺灣工藝研究發展中心"
     },
     {
       "event_date": "2026-01-01",
@@ -1405,7 +1383,7 @@
       "category": "總經"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "title": "美國 CPI 發布 (預估)",
       "category": "CPI"
     },
