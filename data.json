@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T08:20:30.190794+08:00",
+  "generated_at": "2026-12-19T08:12:58.824785+08:00",
   "source": "github-actions",
   "wisdom": [
     {
       "quote": "反過來想，總是反過來想。",
-      "author": "查理·蒙格",
-      "explanation": "在投資與生活中，比起思考如何快速成功，更重要的是思考如何避免失敗與愚蠢的決定。避開危險，成功自然會隨之而來。",
-      "reminder": "在市場熱絡時，先想想最糟糕的情況是什麼，確保自己的資產配置能承受下行風險。",
-      "date": "2026-12-18"
+      "author": "查理·蒙格 (Charlie Munger)",
+      "explanation": "在投資與生活中，比起思考如何快速獲得成功，先思考如何避免失敗與愚蠢的決定，往往更能幫你避開絕大多數的毀滅性災難。",
+      "reminder": "做任何投資決策前，先問問自己『這筆交易可能會因為什麼原因歸零？』，避開致命陷阱永遠是長期致勝的第一步。",
+      "date": "2026-12-19"
     }
   ],
   "activities": [
@@ -430,17 +430,6 @@
       "organizer": "(中華民國)中台世界博物館"
     },
     {
-      "event_date": "2026-03-06",
-      "end_date": "2026-12-18",
-      "title": "【中市圖沙鹿深波分館】書藝讀書會—書法研習",
-      "category": "圖書館講座",
-      "venue": "臺中市立圖書館沙鹿深波分館",
-      "city": "臺中市",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://reurl.cc/YDl4l0；https://reurl.cc/Wb4AdL",
-      "organizer": "(中華民國)翁啟耀"
-    },
-    {
       "event_date": "2026-03-01",
       "end_date": "2026-12-20",
       "title": "英文小學堂",
@@ -494,17 +483,6 @@
       "summary": "文化部開放資料 (講座)",
       "url": "http://www.hsinrong.org/",
       "organizer": "(中華民國)陳素微"
-    },
-    {
-      "event_date": "2026-01-16",
-      "end_date": "2026-12-18",
-      "title": "竹頭文學讀書會",
-      "category": "圖書館講座",
-      "venue": "欣榮紀念圖書館暨玉蘭文化會館",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://www.facebook.com/profile.php?id=100064705267614#",
-      "organizer": "(中華民國)林怡君"
     },
     {
       "event_date": "2026-01-08",
@@ -1427,7 +1405,7 @@
       "category": "總經"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-10",
       "title": "美國 CPI 發布 (預估)",
       "category": "CPI"
     },
