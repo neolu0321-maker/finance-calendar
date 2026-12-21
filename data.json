@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T07:47:31.783160+08:00",
+  "generated_at": "2026-12-21T08:18:09.782642+08:00",
   "source": "github-actions",
   "wisdom": [
     {
-      "quote": "在別人貪婪時恐懼，在別人恐懼時貪婪。",
-      "author": "巴菲特",
-      "explanation": "當市場大眾過度樂觀盲目搶購時，你應該戒慎恐懼；當大眾陷入極度恐慌不計代價拋售時，反而是精明投資人尋找優質資產撿便宜的最佳時機。",
-      "reminder": "投資應建立在客觀的價值評估之上，千萬不要被大眾短期情緒驅使而追高殺低。",
-      "date": "2026-12-20"
+      "quote": "反過來想，總是反過來想。",
+      "author": "查理·蒙格",
+      "explanation": "在投資與思考問題時，與其花心力研究如何獲得極大的成功，不如先列出所有會導致失敗的原因，並全力避免它們。",
+      "reminder": "定期檢視投資組合，優先排除可能引發災難性虧損的致命風險，勝過盲目追求高報酬。",
+      "date": "2026-12-21"
     }
   ],
   "activities": [
@@ -243,72 +243,6 @@
       "organizer": ""
     },
     {
-      "event_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "title": "2026卦山天空音樂會：彰化青年管樂團《冬日聖誕經典》",
-      "category": "文化中心活動",
-      "venue": "國立彰化生活美學館",
-      "city": "彰化縣",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://event.culture.tw/mocweb/reg/CHCSEC/Detail.init.ctr?actId=60309",
-      "organizer": "(中華民國)彰化青年管樂團"
-    },
-    {
-      "event_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "title": "弦．深語",
-      "category": "文化中心活動",
-      "venue": "高雄市音樂館演奏廳",
-      "city": "高雄市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOFDIW",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "title": "【廟語心聲】松山霞海文化小旅行｜河港記憶 × 庶民生活 × 多元信仰",
-      "category": "文化中心活動",
-      "venue": "松山霞海城隍廟",
-      "city": "松山區",
-      "summary": "文化部開放資料 (親子與綜合)",
-      "url": "https://nicetrip.tw/activity-detail.html?event=temple-songshan-xiahai-20261220",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-19",
-      "end_date": "2026-12-21",
-      "title": "2026 世界冥想日｜共振之聲療癒節",
-      "category": "文化中心活動",
-      "venue": "文山農場",
-      "city": "新店區",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://aiya-event.web.flashfalcon.info/?referrer=26470",
-      "organizer": "葉穎｜Jot Taj 燦爛之光 Svara Soma｜林慶洲｜Angus｜留聲樂團 嶼澎＆dongyi｜祂陽｜Śūnya 靈感流域｜Boka"
-    },
-    {
-      "event_date": "2026-12-19",
-      "end_date": "2026-12-20",
-      "title": "12月19-20日【走進衝突現場——採訪實戰培訓工作坊】",
-      "category": "文化中心活動",
-      "venue": "12月19-20日【走進衝突現場——採訪實戰培訓工作坊】",
-      "city": "大安區",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://neti.cc/1oa1ydo",
-      "organizer": "自然保育與環境資訊基金會 環境資訊中心"
-    },
-    {
-      "event_date": "2026-12-06",
-      "end_date": "2026-12-20",
-      "title": "2026年12月【員林市立圖書館-說故事活動】共2場",
-      "category": "圖書館講座",
-      "venue": "彰化縣員林市立圖書館",
-      "city": "彰化縣",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://www.facebook.com/yuanlinlibrary",
-      "organizer": "(中華民國)員林市立圖書館志工、彰化縣故事閱讀協會"
-    },
-    {
       "event_date": "2026-11-11",
       "end_date": "2026-12-31",
       "title": "temavelak 接手－承傳排灣族雙管口、鼻笛藝術行動展",
@@ -329,17 +263,6 @@
       "summary": "文化部開放資料 (親子與綜合)",
       "url": "https://theme.ia.gov.tw/iaBike/index.aspx",
       "organizer": ""
-    },
-    {
-      "event_date": "2026-07-24",
-      "end_date": "2026-12-20",
-      "title": "115年秋季藝文研習班",
-      "category": "美術館展覽",
-      "venue": "臺中市港區藝術中心",
-      "city": "臺中市",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://tcsac.taichung.gov.tw/Activity/Activity_More?id=81bc2ff98bd4407aa40d1aeaca3be0b3",
-      "organizer": "(中華民國)臺中市港區藝術中心"
     },
     {
       "event_date": "2026-07-08",
@@ -419,17 +342,6 @@
       "organizer": "(中華民國)中台世界博物館"
     },
     {
-      "event_date": "2026-03-01",
-      "end_date": "2026-12-20",
-      "title": "英文小學堂",
-      "category": "圖書館講座",
-      "venue": "欣榮紀念圖書館暨玉蘭文化會館",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (講座)",
-      "url": "http://www.hsinrong.org",
-      "organizer": "(中華民國)汪宥穎"
-    },
-    {
       "event_date": "2026-01-29",
       "end_date": "2026-12-31",
       "title": "大英博物館鉅獻《埃及之王：法老》",
@@ -505,17 +417,6 @@
       "summary": "文化部開放資料 (講座)",
       "url": "https://reurl.cc/K2xvmM",
       "organizer": "(中華民國)蔡惠茹"
-    },
-    {
-      "event_date": "2026-01-04",
-      "end_date": "2026-12-20",
-      "title": "2026玉山國家公園與鄰共好系列-東埔地區導覽解說教育活動（24場次）",
-      "category": "文化中心活動",
-      "venue": "信義鄉（南投縣）=",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://www.taiwan.nps.gov.tw/home/zh-tw.html",
-      "organizer": "(中華民國)玉山國家公園管理處"
     },
     {
       "event_date": "2026-01-03",
@@ -1190,17 +1091,6 @@
     },
     {
       "event_date": "2026-01-01",
-      "end_date": "2026-12-20",
-      "title": "從廢棄材料到臺灣工藝——「流動：永續工藝書展」",
-      "category": "文化中心活動",
-      "venue": "國立臺灣工藝研究發展中心（臺灣工藝文化園區）",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.ntcri.gov.tw/home/zh-tw/exhibition",
-      "organizer": "(中華民國)國立臺灣工藝研究發展中心"
-    },
-    {
-      "event_date": "2026-01-01",
       "end_date": "2026-12-31",
       "title": "生活工藝館-陶藝DIY手作體驗",
       "category": "文化中心活動",
@@ -1383,7 +1273,7 @@
       "category": "總經"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-10",
       "title": "美國 CPI 發布 (預估)",
       "category": "CPI"
     },
