@@ -1,16 +1,27 @@
 {
-  "generated_at": "2026-12-21T08:18:09.782642+08:00",
+  "generated_at": "2026-12-22T10:36:09.449715+08:00",
   "source": "github-actions",
   "wisdom": [
     {
       "quote": "反過來想，總是反過來想。",
       "author": "查理·蒙格",
-      "explanation": "在投資與思考問題時，與其花心力研究如何獲得極大的成功，不如先列出所有會導致失敗的原因，並全力避免它們。",
-      "reminder": "定期檢視投資組合，優先排除可能引發災難性虧損的致命風險，勝過盲目追求高報酬。",
-      "date": "2026-12-21"
+      "explanation": "在投資與生活中，比起思考如何獲得成功，先想想如何避免失敗更能讓你遠離重大災難。",
+      "reminder": "別試圖展現聰明，只要確保自己長期不犯傻，回報就會非常驚人。",
+      "date": "2026-12-22"
     }
   ],
   "activities": [
+    {
+      "event_date": "2027-03-28",
+      "end_date": "2027-03-28",
+      "title": "《巴黎之吻》 2027雅卓藝術長笛團音樂會",
+      "category": "文化中心活動",
+      "venue": "國家兩廳院演奏廳",
+      "city": "中正區",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/event/2114958895218429953?srsltid=AY6E963WRw7F-XqQouZd4LyhdlCHnc3StALHAKxXZQ8qt1L11PeDWZ-Y",
+      "organizer": "雅卓藝術長笛團"
+    },
     {
       "event_date": "2027-02-21",
       "end_date": "2027-02-21",
@@ -1273,7 +1284,7 @@
       "category": "總經"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "title": "美國 CPI 發布 (預估)",
       "category": "CPI"
     },
