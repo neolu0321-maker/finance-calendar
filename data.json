@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T10:36:09.449715+08:00",
+  "generated_at": "2026-12-23T09:10:15.338388+08:00",
   "source": "github-actions",
   "wisdom": [
     {
       "quote": "反過來想，總是反過來想。",
       "author": "查理·蒙格",
-      "explanation": "在投資與生活中，比起思考如何獲得成功，先想想如何避免失敗更能讓你遠離重大災難。",
-      "reminder": "別試圖展現聰明，只要確保自己長期不犯傻，回報就會非常驚人。",
-      "date": "2026-12-22"
+      "explanation": "在投資與人生中，與其不斷思考如何才能賺大錢，不如先列出所有會導致慘敗與虧損的原因，並在操作中全力避免它們。",
+      "reminder": "當市場氣氛過熱時，切勿盲目追高，請先評估最壞情況下自己能承受的風險上限。",
+      "date": "2026-12-23"
     }
   ],
   "activities": [
@@ -240,17 +240,6 @@
       "city": "高雄市",
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1E0CIOY",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "title": "一個只有女人的家：如榕樹般的母女的連結（蘇是 ╳ 郝妮爾）",
-      "category": "文化中心活動",
-      "venue": "線上活動",
-      "city": "線上活",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://meet.google.com/nna-odmk-ggf",
       "organizer": ""
     },
     {
