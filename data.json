@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T09:10:15.338388+08:00",
+  "generated_at": "2026-12-24T09:15:34.119086+08:00",
   "source": "github-actions",
   "wisdom": [
     {
       "quote": "反過來想，總是反過來想。",
       "author": "查理·蒙格",
-      "explanation": "在投資與人生中，與其不斷思考如何才能賺大錢，不如先列出所有會導致慘敗與虧損的原因，並在操作中全力避免它們。",
-      "reminder": "當市場氣氛過熱時，切勿盲目追高，請先評估最壞情況下自己能承受的風險上限。",
-      "date": "2026-12-23"
+      "explanation": "在面對投資決策時，與其苦思如何快速致富，不如先思考哪些愚蠢行為會導致毀滅性的虧損，並全力避免它們。",
+      "reminder": "進入市場前，請先評估自己能承受的最大回撤與最壞情況，而不是只盯著潛在的獲利。",
+      "date": "2026-12-24"
     }
   ],
   "activities": [
@@ -21,6 +21,17 @@
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://www.opentix.life/event/2114958895218429953?srsltid=AY6E963WRw7F-XqQouZd4LyhdlCHnc3StALHAKxXZQ8qt1L11PeDWZ-Y",
       "organizer": "雅卓藝術長笛團"
+    },
+    {
+      "event_date": "2027-03-07",
+      "end_date": "2027-03-07",
+      "title": "驚蟄音樂祭《樂脈》島嶼的時空迴響",
+      "category": "美術館展覽",
+      "venue": "嘉義縣表演藝術中心演藝廳",
+      "city": "嘉義縣",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1K11JIJ",
+      "organizer": ""
     },
     {
       "event_date": "2027-02-21",
@@ -128,6 +139,17 @@
       "category": "文化中心活動",
       "venue": "紀州庵文學森林",
       "city": "中正區",
+      "summary": "文化部開放資料 (講座)",
+      "url": "https://kishuan.org.tw/activity_detail1929.htm",
+      "organizer": "紀州庵文學森林"
+    },
+    {
+      "event_date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "title": "1月我們的文學夢：臥斧",
+      "category": "文化中心活動",
+      "venue": "上海商銀總行大樓多功能廳",
+      "city": "中山區",
       "summary": "文化部開放資料 (講座)",
       "url": "https://kishuan.org.tw/activity_detail1929.htm",
       "organizer": "紀州庵文學森林"
