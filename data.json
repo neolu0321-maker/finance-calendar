@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T09:15:34.119086+08:00",
+  "generated_at": "2026-12-25T09:10:48.762624+08:00",
   "source": "github-actions",
   "wisdom": [
     {
       "quote": "反過來想，總是反過來想。",
       "author": "查理·蒙格",
-      "explanation": "在面對投資決策時，與其苦思如何快速致富，不如先思考哪些愚蠢行為會導致毀滅性的虧損，並全力避免它們。",
-      "reminder": "進入市場前，請先評估自己能承受的最大回撤與最壞情況，而不是只盯著潛在的獲利。",
-      "date": "2026-12-24"
+      "explanation": "在思考投資與人生決策時，除了追求成功，更重要的是先思考如何避免失敗與踩坑。",
+      "reminder": "做任何交易前，請先設想最糟糕的情境並做好風險管理，確保自己能在極端市場中生存下來。",
+      "date": "2026-12-25"
     }
   ],
   "activities": [
@@ -254,17 +254,6 @@
       "organizer": "寶嚴山寶嚴禪寺"
     },
     {
-      "event_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "title": "2026黃詩雅小提琴獨奏會《走向光明》",
-      "category": "文化中心活動",
-      "venue": "衛武營國家藝術文化中心表演廳",
-      "city": "高雄市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1E0CIOY",
-      "organizer": ""
-    },
-    {
       "event_date": "2026-11-11",
       "end_date": "2026-12-31",
       "title": "temavelak 接手－承傳排灣族雙管口、鼻笛藝術行動展",
@@ -395,28 +384,6 @@
       "summary": "文化部開放資料 (講座)",
       "url": "https://www.facebook.com/sunnybookshouse/",
       "organizer": "(中華民國)朗朗小書房"
-    },
-    {
-      "event_date": "2026-01-22",
-      "end_date": "2026-12-24",
-      "title": "生活美學讀書會",
-      "category": "圖書館講座",
-      "venue": "欣榮紀念圖書館暨玉蘭文化會館",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (講座)",
-      "url": "http://www.hsinrong.org/",
-      "organizer": "(中華民國)陳素微"
-    },
-    {
-      "event_date": "2026-01-08",
-      "end_date": "2026-12-24",
-      "title": "【中市圖沙鹿深波分館】忘年彩虹讀書會-油畫研習 ",
-      "category": "圖書館講座",
-      "venue": "臺中市立圖書館沙鹿深波分館",
-      "city": "臺中市",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://www.instagram.com/p/DVLM1e8kirN/",
-      "organizer": "(中華民國)沙鹿深波油畫班"
     },
     {
       "event_date": "2026-01-07",
@@ -1295,7 +1262,7 @@
       "category": "總經"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-10",
       "title": "美國 CPI 發布 (預估)",
       "category": "CPI"
     },
