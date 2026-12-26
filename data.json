@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T09:10:48.762624+08:00",
+  "generated_at": "2026-12-26T08:59:53.255933+08:00",
   "source": "github-actions",
   "wisdom": [
     {
       "quote": "反過來想，總是反過來想。",
       "author": "查理·蒙格",
-      "explanation": "在思考投資與人生決策時，除了追求成功，更重要的是先思考如何避免失敗與踩坑。",
-      "reminder": "做任何交易前，請先設想最糟糕的情境並做好風險管理，確保自己能在極端市場中生存下來。",
-      "date": "2026-12-25"
+      "explanation": "面對複雜的投資市場與人生決策時，與其思考如何才能成功，不如先思考如何才會失敗。從反向角度切入，能幫助我們更清晰地識別並規避重大風險。",
+      "reminder": "在擬定任何投資計畫時，請先評估最壞情況下的承受能力，確保自己不會因為單一錯誤而遭遇毀滅性的打擊。",
+      "date": "2026-12-26"
     }
   ],
   "activities": [
@@ -188,6 +188,17 @@
       "organizer": "(中華民國)奇美博物館;(英國)大英博物館"
     },
     {
+      "event_date": "2027-01-01",
+      "end_date": "2027-12-31",
+      "title": "SEVENTEEN 歌詞明信片組",
+      "category": "文化中心活動",
+      "venue": "商品",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (親子與綜合)",
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1K3WXZ2",
+      "organizer": ""
+    },
+    {
       "event_date": "2026-12-27",
       "end_date": "2026-12-27",
       "title": "「拾」品樂十週年音樂會",
@@ -223,23 +234,23 @@
     {
       "event_date": "2026-12-26",
       "end_date": "2026-12-26",
+      "title": "2026 鄭晟河x金永所 台灣巡迴演奏會",
+      "category": "美術館展覽",
+      "venue": "新民高中藝術中心音樂廳",
+      "city": "臺中市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GRIMGD",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-26",
+      "end_date": "2026-12-26",
       "title": "新星扎根新秀鋼琴獨奏發表會",
       "category": "文化中心活動",
       "venue": "高雄市音樂館演奏廳",
       "city": "高雄市",
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IEDPQ0",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "title": "2026 鄭晟河x金永所 台灣巡迴演奏會",
-      "category": "文化中心活動",
-      "venue": "高雄市音樂館演奏廳",
-      "city": "高雄市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GRIMGD",
       "organizer": ""
     },
     {
@@ -1262,7 +1273,7 @@
       "category": "總經"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "title": "美國 CPI 發布 (預估)",
       "category": "CPI"
     },
