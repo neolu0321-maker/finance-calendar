@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T08:59:53.255933+08:00",
+  "generated_at": "2026-12-27T08:28:03.376631+08:00",
   "source": "github-actions",
   "wisdom": [
     {
-      "quote": "反過來想，總是反過來想。",
-      "author": "查理·蒙格",
-      "explanation": "面對複雜的投資市場與人生決策時，與其思考如何才能成功，不如先思考如何才會失敗。從反向角度切入，能幫助我們更清晰地識別並規避重大風險。",
-      "reminder": "在擬定任何投資計畫時，請先評估最壞情況下的承受能力，確保自己不會因為單一錯誤而遭遇毀滅性的打擊。",
-      "date": "2026-12-26"
+      "date": "2026-12-27",
+      "quote": "等待 AI 靈感中...",
+      "author": "系統",
+      "explanation": "錯誤代碼: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3.6-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 39.332525232s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://aistudio.google.com/docs/rate-limits\"\n}\n, violations {\n  description: \"Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\"\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-3.6-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n  quota_value: 5\n}\n, retry_delay {\n  seconds: 39\n}\n]",
+      "reminder": "請稍後重試"
     }
   ],
   "activities": [
@@ -212,6 +212,17 @@
     {
       "event_date": "2026-12-27",
       "end_date": "2026-12-27",
+      "title": "2026 鄭晟河x金永所 台灣巡迴演奏會",
+      "category": "文化中心活動",
+      "venue": "福華國際文教會館卓越堂",
+      "city": "台北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GRIMGD",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-27",
+      "end_date": "2026-12-27",
       "title": "醫聲無界系列－跨越想像的弦樂旅程",
       "category": "文化中心活動",
       "venue": "衛武營國家藝術文化中心表演廳",
@@ -230,28 +241,6 @@
       "summary": "文化部開放資料 (講座)",
       "url": "https://www.facebook.com/yuanlinlibrary",
       "organizer": "(中華民國)員林市立圖書館"
-    },
-    {
-      "event_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "title": "2026 鄭晟河x金永所 台灣巡迴演奏會",
-      "category": "美術館展覽",
-      "venue": "新民高中藝術中心音樂廳",
-      "city": "臺中市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GRIMGD",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "title": "新星扎根新秀鋼琴獨奏發表會",
-      "category": "文化中心活動",
-      "venue": "高雄市音樂館演奏廳",
-      "city": "高雄市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IEDPQ0",
-      "organizer": ""
     },
     {
       "event_date": "2026-12-25",
@@ -331,39 +320,6 @@
       "organizer": "新月藝文"
     },
     {
-      "event_date": "2026-06-20",
-      "end_date": "2026-12-26",
-      "title": "星空音樂會-西伯米達部落樂團（5場）",
-      "category": "文化中心活動",
-      "venue": "仁愛鄉（南投縣）=",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://reurl.cc/M3QzNL",
-      "organizer": "(中華民國)西伯米達部落樂團"
-    },
-    {
-      "event_date": "2026-05-09",
-      "end_date": "2026-12-26",
-      "title": "墨香茶藝──品茶．拓印質感體驗",
-      "category": "博物館活動",
-      "venue": "中台世界博物館",
-      "city": "埔里鎮",
-      "summary": "文化部開放資料 (親子與綜合)",
-      "url": "https://lihi1.me/GI53W",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-05-09",
-      "end_date": "2026-12-26",
-      "title": "墨香茶藝──品茶．拓印質感體驗",
-      "category": "文化中心活動",
-      "venue": "埔里鎮（南投縣）=",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (親子與綜合)",
-      "url": "https://ctwm-ma.oen.tw/events/3AYqUzBrLbLitUvMKo8UX22oafh",
-      "organizer": "(中華民國)中台世界博物館"
-    },
-    {
       "event_date": "2026-01-29",
       "end_date": "2026-12-31",
       "title": "大英博物館鉅獻《埃及之王：法老》",
@@ -386,17 +342,6 @@
       "organizer": "(中華民國)吳金忠"
     },
     {
-      "event_date": "2026-01-24",
-      "end_date": "2026-12-26",
-      "title": "2026☼朗朗故事樹/朗朗小書房x朗朗愛閱基地",
-      "category": "文化中心活動",
-      "venue": "東區（新竹市）=",
-      "city": "新竹市",
-      "summary": "文化部開放資料 (講座)",
-      "url": "https://www.facebook.com/sunnybookshouse/",
-      "organizer": "(中華民國)朗朗小書房"
-    },
-    {
       "event_date": "2026-01-07",
       "end_date": "2026-12-30",
       "title": "英文演講會",
@@ -417,17 +362,6 @@
       "summary": "文化部開放資料 (講座)",
       "url": "https://reurl.cc/K2xvmM",
       "organizer": "(中華民國)蔡惠茹"
-    },
-    {
-      "event_date": "2026-01-03",
-      "end_date": "2026-12-26",
-      "title": "電影小說讀書會",
-      "category": "圖書館講座",
-      "venue": "欣榮紀念圖書館暨玉蘭文化會館",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (講座)",
-      "url": "http://www.hsinrong.org/",
-      "organizer": "(中華民國)林盈銓"
     },
     {
       "event_date": "2026-01-02",
@@ -1271,11 +1205,6 @@
       "date": "2026-12-04",
       "title": "美國非農就業報告 (NFP)",
       "category": "總經"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "美國 CPI 發布 (預估)",
-      "category": "CPI"
     },
     {
       "date": "2026-12-16",
