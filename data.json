@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-31T09:33:15.792316+08:00",
+  "generated_at": "2027-01-01T09:49:46.815401+08:00",
   "source": "github-actions",
   "wisdom": [
     {
       "quote": "反過來想，總是反過來想。",
-      "author": "查理·蒙格 (Charlie Munger)",
-      "explanation": "思考問題時，與其研究如何才能成功，不如先想想怎樣做會導致失敗，然後在投資決策中設法避免那些危險因素。",
-      "reminder": "進入市場前先評估潛在的風險與虧損上限，永遠比只盯著預期的報酬更能長久保護你的資本。",
-      "date": "2026-12-31"
+      "author": "查理·蒙格",
+      "explanation": "思考投資問題時，不要只專注於如何獲得成功，更要優先思考哪些行為會導致失敗，並盡可能避開這些錯誤。",
+      "reminder": "在市場波動加劇時，先確保自己不會因為過度槓桿或盲目跟風而面臨毀滅性虧損，生存永遠比獲利更重要。",
+      "date": "2027-01-01"
     }
   ],
   "activities": [
@@ -475,6 +475,17 @@
     },
     {
       "event_date": "2027-02-08",
+      "end_date": "2027-05-02",
+      "title": "寶可夢 × 工藝展：美與匠心的綺趣相遇",
+      "category": "文化中心活動",
+      "venue": "松山文創園區 5號倉庫",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.opentix.life/program/2105226400121249793",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-02-08",
       "end_date": "2027-02-08",
       "title": "衛武營新春限定 | 雙廳院自由探索－戲劇院與音樂廳",
       "category": "文化中心活動",
@@ -573,6 +584,17 @@
       "organizer": ""
     },
     {
+      "event_date": "2027-01-30",
+      "end_date": "2027-04-18",
+      "title": "流光藝境",
+      "category": "文化中心活動",
+      "venue": "松山文創園區 1號倉庫",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.opentix.life/program/2112542232877936641",
+      "organizer": ""
+    },
+    {
       "event_date": "2027-01-29",
       "end_date": "2027-01-29",
       "title": "2027國際大師鋼琴藝術節大師系列—海老彰子鋼琴獨奏會",
@@ -592,6 +614,28 @@
       "city": "臺北市",
       "summary": "文化部開放資料 (講座)",
       "url": "https://www.opentix.life/program/2122519378665308161",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-27",
+      "end_date": "2027-02-10",
+      "title": "羊揚得藝",
+      "category": "文化中心活動",
+      "venue": "美學空間",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4623",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-27",
+      "end_date": "2027-02-10",
+      "title": "光景之間—大地、生命與人間的凝視",
+      "category": "文化中心活動",
+      "venue": "第3展覽廳",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4621",
       "organizer": ""
     },
     {
@@ -782,6 +826,83 @@
       "organizer": ""
     },
     {
+      "event_date": "2027-01-16",
+      "end_date": "2027-02-27",
+      "title": "「借景」林煒翔　LIN Wei-Hsiang: Borrowing Scenery",
+      "category": "文化中心活動",
+      "venue": "安卓藝術",
+      "city": "內湖區",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.art-msac.com/exhibitions/160/overview/",
+      "organizer": "林煒翔"
+    },
+    {
+      "event_date": "2027-01-16",
+      "end_date": "2027-02-27",
+      "title": "「山妻」鍾舜文  Wife of the Mountains",
+      "category": "文化中心活動",
+      "venue": "安卓藝術",
+      "city": "內湖區",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.art-msac.com/exhibitions/161/overview/",
+      "organizer": "鍾舜文"
+    },
+    {
+      "event_date": "2027-01-16",
+      "end_date": "2027-02-20",
+      "title": "春光外洩_孫培懋個展",
+      "category": "美術館展覽",
+      "venue": "月臨畫廊",
+      "city": "台中市",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.moongallery.com.tw/gallery_detail.asp?st=2&cat=386",
+      "organizer": "月臨畫廊"
+    },
+    {
+      "event_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "title": "開門迎賓｜1/16 淨林苑老屋開放參觀",
+      "category": "文化中心活動",
+      "venue": "淨林苑",
+      "city": "中西區",
+      "summary": "文化部開放資料 (親子與綜合)",
+      "url": "https://jinglinyuan.com/events/open-house/?utm_source=iculture&utm_medium=listing&utm_campaign=open_house_0116",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "title": "傳愛在康橋 2027林口康橋管弦樂團年度公益音樂會",
+      "category": "文化中心活動",
+      "venue": "臺北市中山堂中正廳",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I5ROJP",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-13",
+      "end_date": "2027-01-24",
+      "title": "風象畫會 2027年度抽象畫展",
+      "category": "文化中心活動",
+      "venue": "美學空間",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4622",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-13",
+      "end_date": "2027-01-24",
+      "title": "漸悟和頓悟的水墨書法創作—程英斌和張尚為雙人展",
+      "category": "文化中心活動",
+      "venue": "第3展覽廳",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4620",
+      "organizer": "程英斌、張尚為"
+    },
+    {
       "event_date": "2027-01-12",
       "end_date": "2027-01-12",
       "title": "愛與命定的形塑-古諾《羅密歐與茱麗葉》歌劇選粹",
@@ -834,6 +955,28 @@
       "city": "臺北市",
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://www.opentix.life/program/2117135115734577153",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "title": "2027 許凱閔室內音樂會『音樂旅行』",
+      "category": "文化中心活動",
+      "venue": "衛武營國家藝術文化中心表演廳",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2095784978943721473",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "title": "《探戈的午後述說》｜ 人聲與班多鈕",
+      "category": "文化中心活動",
+      "venue": "禾禾文化空間",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2116108060006703105",
       "organizer": ""
     },
     {
@@ -945,6 +1088,61 @@
       "summary": "文化部開放資料 (音樂戲劇)",
       "url": "https://www.opentix.life/program/2114896588664922112",
       "organizer": ""
+    },
+    {
+      "event_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "title": "《探戈的六種凝望》｜ 四重奏之夜",
+      "category": "文化中心活動",
+      "venue": "禾禾文化空間",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2116103638126772225",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-09",
+      "end_date": "2027-01-31",
+      "title": "〈公園裡什麼都有〉張梓鈞 x 鵬雄 插畫聯展",
+      "category": "文化中心活動",
+      "venue": "Smohouse思默好時 - 3F好睞空間",
+      "city": "南屯區",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.smohouse.com/space/2027_1_exhibition/",
+      "organizer": "張梓鈞,鵬雄"
+    },
+    {
+      "event_date": "2027-01-09",
+      "end_date": "2027-02-20",
+      "title": "無界繁生 王婕林＆賴冠仲聯展",
+      "category": "文化中心活動",
+      "venue": "展覽日期",
+      "city": "中山區",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.facebook.com/share/1EH5bm2beH/",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-09",
+      "end_date": "2027-01-31",
+      "title": "曼荼流轉Mandala Flow",
+      "category": "文化中心活動",
+      "venue": "新浜碼頭藝術空間",
+      "city": "鹽埕區",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://sinpink.com/",
+      "organizer": "余紫詠"
+    },
+    {
+      "event_date": "2027-01-09",
+      "end_date": "2027-02-20",
+      "title": "技境_陳浚豪｜楊忠銘｜黃立穎",
+      "category": "美術館展覽",
+      "venue": "月臨畫廊",
+      "city": "西區英",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.moongallery.com.tw/gallery_detail.asp?st=2&cat=385",
+      "organizer": "月臨畫廊"
     },
     {
       "event_date": "2027-01-09",
@@ -1245,6 +1443,61 @@
     },
     {
       "event_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "title": "字遊，自在：旅行文學展",
+      "category": "文化中心活動",
+      "venue": "國立臺灣文學館",
+      "city": "臺南市",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=50194",
+      "organizer": "(中華民國)國立臺灣文學館"
+    },
+    {
+      "event_date": "2027-01-01",
+      "end_date": "2027-01-10",
+      "title": "郵玩數世界",
+      "category": "文化中心活動",
+      "venue": "三民區（高雄市）=",
+      "city": "高雄市",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&control_type=page&ne",
+      "organizer": "(中華民國)郵政博物館"
+    },
+    {
+      "event_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "title": "從前從前－繪說童話郵票特展",
+      "category": "博物館活動",
+      "venue": "郵政博物館",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&control_type=page&ne",
+      "organizer": "(中華民國)郵政博物館"
+    },
+    {
+      "event_date": "2027-01-01",
+      "end_date": "2027-04-06",
+      "title": "《最強台灣媽——媽祖文化展》",
+      "category": "文化中心活動",
+      "venue": "臺北花博公園流行館",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.opentix.life/program/2115274531652624385",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-01",
+      "end_date": "2027-02-24",
+      "title": "115學年度全國學生美術比賽特優作品展覽",
+      "category": "文化中心活動",
+      "venue": "第1、2展覽廳",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4619",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-01",
       "end_date": "2027-12-31",
       "title": "SEVENTEEN 歌詞明信片組",
       "category": "文化中心活動",
@@ -1255,436 +1508,183 @@
       "organizer": ""
     },
     {
-      "event_date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "title": "2026 陳品任低音提琴獨奏會",
-      "category": "文化中心活動",
-      "venue": "衛武營國家藝術文化中心表演廳",
-      "city": "高雄市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2072980781115437057",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "title": "富邦世紀音樂盛宴：NSO歲末饗宴《璀璨維也納》",
-      "category": "文化中心活動",
-      "venue": "國家音樂廳",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2074101653195931649",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "title": "2026 NTT歲末音樂會《那麼派—動靜皆宜樂舞派對》",
-      "category": "文化中心活動",
-      "venue": "臺中國家歌劇院大劇院",
-      "city": "臺中市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2100846261949403137",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-11-11",
-      "end_date": "2026-12-31",
-      "title": "temavelak 接手－承傳排灣族雙管口、鼻笛藝術行動展",
-      "category": "文化中心活動",
-      "venue": "原住民族委員會原住民族文化發展中心",
-      "city": "屏東縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.facebook.com/tipcp.tw",
-      "organizer": "(中華民國)伊誕創藝視界"
-    },
-    {
-      "event_date": "2026-10-21",
-      "end_date": "2027-01-11",
-      "title": "2026水圳綠道自行車認證",
-      "category": "文化中心活動",
-      "venue": "2026水圳綠道自行車認證",
-      "city": "包含雲",
-      "summary": "文化部開放資料 (親子與綜合)",
-      "url": "https://theme.ia.gov.tw/iaBike/index.aspx",
-      "organizer": ""
-    },
-    {
-      "event_date": "2026-01-29",
-      "end_date": "2026-12-31",
-      "title": "大英博物館鉅獻《埃及之王：法老》",
+      "event_date": "2026-12-29",
+      "end_date": "2027-02-28",
+      "title": "「禪心．鄉情」李轂摩、蔡友、林隆達、林榮森四家書畫聯展",
       "category": "博物館活動",
-      "venue": "臺南市奇美博物館",
+      "venue": "中台世界博物館",
+      "city": "埔里鎮",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://lihi1.me/ZRTFn",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-25",
+      "end_date": "2027-04-06",
+      "title": "膽大黨 Animation Works展",
+      "category": "文化中心活動",
+      "venue": "華山1914文創園區 東2A、東2B館",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.opentix.life/program/2117081547899428865",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-25",
+      "end_date": "2027-03-28",
+      "title": "排球少年!!動畫10週年紀念展 IMMERSIVE EXHIBITION",
+      "category": "文化中心活動",
+      "venue": "松山文創園區多功能展演廳",
+      "city": "臺北市",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://www.opentix.life/program/2114976362824007681",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-20",
+      "end_date": "2027-01-31",
+      "title": "墨境無界：楊忠銘個展",
+      "category": "美術館展覽",
+      "venue": "曜畫廊",
+      "city": "松山區",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://gallerydesol.com/borderless-inkscape/",
+      "organizer": ""
+    },
+    {
+      "event_date": "2026-12-19",
+      "end_date": "2027-01-16",
+      "title": "大約在冬季—蘇保在・廖禮光・周金團 藝術聯展",
+      "category": "文化中心活動",
+      "venue": "大唐生活美學館",
+      "city": "三民區",
+      "summary": "文化部開放資料 (展覽)",
+      "url": "https://studiotang.com.tw/exhibition_detail.php?id=449",
+      "organizer": "蘇保在・廖禮光・周金團"
+    },
+    {
+      "event_date": "2026-12-19",
+      "end_date": "2027-02-14",
+      "title": "2027龍崎光節：空山祭《山息共鳴》",
+      "category": "文化中心活動",
+      "venue": "臺南市龍崎區虎形山公園",
       "city": "臺南市",
       "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.chimeimuseum.org/special-exhibition/68a68f0a422a6/68a68fa1d1a3b",
-      "organizer": "(中華民國)奇美博物館;(英國)大英博物館"
+      "url": "https://www.opentix.life/program/2119633545334366208",
+      "organizer": ""
     },
     {
-      "event_date": "2026-01-02",
-      "end_date": "2026-12-31",
-      "title": "彰化縣歷史建築-埔心羅厝天主堂文物館",
+      "event_date": "2026-12-19",
+      "end_date": "2027-02-14",
+      "title": "2027龍崎光節：空山祭《山息共鳴》無限卡及無限卡組",
       "category": "文化中心活動",
-      "venue": "埔心鄉（彰化縣）=",
-      "city": "彰化縣",
+      "venue": "臺南市龍崎區虎形山公園",
+      "city": "臺南市",
       "summary": "文化部開放資料 (展覽)",
-      "url": "https://culture.bocach.gov.tw/portfolio/",
-      "organizer": "(中華民國)羅厝天主堂文物館"
+      "url": "https://www.opentix.life/program/2119963012313812993",
+      "organizer": ""
     },
     {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "亮光與暗影：1945年前後的臺灣重要史料微型展",
-      "category": "文化中心活動",
-      "venue": "國史館臺灣文獻館",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.th.gov.tw/new_site/index.php",
-      "organizer": "(中華民國)國史館臺灣文獻館"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "漫遊里山-地方特色工藝材質展",
-      "category": "文化中心活動",
-      "venue": "國立臺灣工藝研究發展中心（臺灣工藝文化園區）",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.ntcri.gov.tw/home/zh-tw",
-      "organizer": "(中華民國)國立臺灣工藝研究發展中心"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "國史館臺灣文獻館史蹟大樓常設展",
-      "category": "文化中心活動",
-      "venue": "國史館臺灣文獻館",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "http://www.th.gov.tw/new_index/index.php",
-      "organizer": "(中華民國)國史館臺灣文獻館"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "國史館臺灣文獻館文物大樓常設展",
-      "category": "文化中心活動",
-      "venue": "國史館臺灣文獻館",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.th.gov.tw/",
-      "organizer": "(中華民國)國史館臺灣文獻館"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "第三特展室（兒童館）：客庄遊樂去－探索客庄生活智慧及節慶生活",
-      "category": "文化中心活動",
-      "venue": "臺灣客家文化館（客家委員會客家文化發展中心）",
-      "city": "苗栗縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://thcdc.hakka.gov.tw/1241/1258/7372/8011/post",
-      "organizer": "(中華民國)客家委員會客家文化發展中心"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "「承蒙客家」臺灣客家文化館常設展",
-      "category": "文化中心活動",
-      "venue": "臺灣客家文化館（客家委員會客家文化發展中心）",
-      "city": "苗栗縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://thcdc.hakka.gov.tw/1241/1258/1259/1811/post",
-      "organizer": "(中華民國)客家委員會客家文化發展中心"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "木雕修護101",
+      "event_date": "2026-12-12",
+      "end_date": "2027-04-13",
+      "title": "現代藝術百年：莫內到馬諦斯-托雷多美術館珍藏展II",
       "category": "美術館展覽",
-      "venue": "朱銘美術館",
-      "city": "新北市",
+      "venue": "富邦美術館1樓",
+      "city": "臺北市",
       "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.juming.org.tw/mainssl/modules/MySpace/BlogInfo.php?xmlid=375846",
-      "organizer": "(中華民國)朱銘"
+      "url": "https://www.opentix.life/program/2107772014162726913",
+      "organizer": ""
     },
     {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "賽夏族文化器物常設展",
-      "category": "文化中心活動",
-      "venue": "苗栗縣賽夏族民俗文物館",
-      "city": "苗栗縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://cipa.miaoli.gov.tw/Default.aspx",
-      "organizer": "(中華民國)苗栗縣政府原住民族及族群發展處"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "泰雅文物館常設展",
-      "category": "文化中心活動",
-      "venue": "苗栗縣泰雅原住民文化產業區",
-      "city": "苗栗縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://cipa.miaoli.gov.tw/Default.aspx",
-      "organizer": "(中華民國)苗栗縣政府原住民族及族群發展處"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "竹藝博物館常設展",
-      "category": "文化中心活動",
-      "venue": "南投縣政府文化局",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.nthcc.gov.tw/",
-      "organizer": "(中華民國)南投縣政府文化局"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "三義木雕博物館常設展",
+      "event_date": "2026-12-12",
+      "end_date": "2027-03-07",
+      "title": "動物王國大探險展-比薩大學自然史博物館 高雄站",
       "category": "博物館活動",
-      "venue": "三義木雕博物館",
-      "city": "苗栗縣",
+      "venue": "國立科學工藝博物館 一、二特展廳",
+      "city": "高雄市",
       "summary": "文化部開放資料 (展覽)",
-      "url": "http://wood.mlc.gov.tw/",
-      "organizer": "(中華民國)苗栗縣政府文化觀光局"
+      "url": "https://www.opentix.life/program/2112025648284856321",
+      "organizer": ""
     },
     {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "地質科學廳常設展（3月2日至6月1日空調設備改善工程休館）",
-      "category": "文化中心活動",
-      "venue": "車籠埔斷層保存園區",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.nmns.edu.tw/park_cfpp/",
-      "organizer": "(中華民國)國立自然科學博物館車籠埔斷層保存園區"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "斷層槽溝保存館常設展（3月2日至6月1日空調設備改善工程休館）",
-      "category": "文化中心活動",
-      "venue": "車籠埔斷層保存園區",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.nmns.edu.tw/park_cfpp/",
-      "organizer": "(中華民國)國立自然科學博物館車籠埔斷層保存園區"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "電磁視界2.0：消失的科學家（3月2日至6月1日空調設備改善工程休館）",
-      "category": "文化中心活動",
-      "venue": "車籠埔斷層保存園區",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.nmns.edu.tw/",
-      "organizer": "(中華民國)國立自然科學博物館車籠埔斷層保存園區"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "西方浪漫．臺灣製造—70年代臺灣瓷偶產業的故事",
-      "category": "文化中心活動",
-      "venue": "苗栗工藝產業研發分館",
-      "city": "苗栗縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://event.culture.tw/mocweb/reg/NTCRI/Index.init.ctr?openExternalBrowser=1",
-      "organizer": "(中華民國)國立台灣工藝研究發展中心苗栗工藝產業研發分館"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "「玉山大事記-認識玉山的歷史」常設展",
-      "category": "文化中心活動",
-      "venue": "玉山國家公園管理處水里遊客中心",
-      "city": "南投縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.ysnp.gov.tw/",
-      "organizer": "(中華民國)玉山國家公園管理處"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "戴勝益創作個展",
+      "event_date": "2026-12-05",
+      "end_date": "2027-01-02",
+      "title": "第十二屆《雲．想．藝》雕塑聯展 - 指尖的重量",
       "category": "美術館展覽",
-      "venue": "益品美術館",
-      "city": "南投縣",
+      "venue": "青雲畫廊",
+      "city": "中山區",
       "summary": "文化部開放資料 (展覽)",
-      "url": "https://epbooks.com.tw/ep-museum",
-      "organizer": "(中華民國)戴勝益"
+      "url": "https://www.cloud-gallery.org/zh-TW/exhibitions/726",
+      "organizer": ""
     },
     {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "「四面亮麗，八方驚奇」玻璃特展",
+      "event_date": "2026-11-28",
+      "end_date": "2027-01-08",
+      "title": "「繪畫之重」薩維里奧．托諾利",
       "category": "文化中心活動",
-      "venue": "台灣玻璃館",
-      "city": "彰化縣",
+      "venue": "安卓藝術",
+      "city": "內湖區",
       "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.timingjump.com.tw/",
-      "organizer": "(中華民國)台灣玻璃館"
+      "url": "https://www.art-msac.com/exhibitions/158/overview/",
+      "organizer": "薩維里奧．托諾利 (Saverio TONOLI)"
     },
     {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "漁業文物展",
+      "event_date": "2026-11-28",
+      "end_date": "2027-01-08",
+      "title": "「NOVAK 」劉致宏",
       "category": "文化中心活動",
-      "venue": "彰化區漁會",
-      "city": "彰化縣",
+      "venue": "安卓藝術",
+      "city": "內湖區",
       "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.cfa101.org.tw/BusinessIntroduction?enid=32085F977C307ADE0DC454D74F05C4FE",
-      "organizer": "(中華民國)彰化區漁會"
+      "url": "https://www.art-msac.com/exhibitions/157-novak-object-memory-and-space/overview/",
+      "organizer": "劉致宏 (Chihhung LIU)"
     },
     {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "光復初期台灣戶籍資料展（花壇鄉戶政事務所）",
+      "event_date": "2026-11-23",
+      "end_date": "2027-06-18",
+      "title": "【我們如何成為現在的樣子】東亞世界的歷史時刻",
       "category": "文化中心活動",
-      "venue": "花壇鄉（彰化縣）=",
-      "city": "彰化縣",
+      "venue": "國立清華大學 捷英文物館",
+      "city": "光復路",
       "summary": "文化部開放資料 (展覽)",
-      "url": "http://house.chcg.gov.tw/huatan/00home/index4.asp",
-      "organizer": "(中華民國)彰化縣文化局"
+      "url": "https://museum.site.nthu.edu.tw/p/412-1153-23157.php?Lang=zh-tw",
+      "organizer": ""
     },
     {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "蚵藝作品常態展",
+      "event_date": "2026-11-05",
+      "end_date": "2029-10-31",
+      "title": "國立中正紀念堂管理處「她的民主路」常設展",
       "category": "文化中心活動",
-      "venue": "王功蚵藝文化館",
-      "city": "彰化縣",
+      "venue": "中正紀念堂 三樓 多媒體人權展區",
+      "city": "中正區",
       "summary": "文化部開放資料 (展覽)",
-      "url": "http://www.ork.org.tw/",
-      "organizer": "(中華民國)王功蚵藝文化館"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "鹿港鎮史文物常態展",
-      "category": "文化中心活動",
-      "venue": "鹿港街長宿舍（鹿港鎮史館）",
-      "city": "彰化縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "http://www.lukang.gov.tw/",
-      "organizer": "(中華民國)鹿港鎮公所"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "彰化基督教醫院院史文物展",
-      "category": "文化中心活動",
-      "venue": "彰化基督教醫院",
-      "city": "彰化縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "http://www.cchhmuseum.org/archive/index.php",
-      "organizer": "(中華民國)彰化基督教醫院"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "與稻香共生常態展─台灣穀堡：稻米博物館",
-      "category": "文化中心活動",
-      "venue": "台灣穀堡",
-      "city": "彰化縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.ricecastle.com.tw/",
-      "organizer": "(中華民國)台灣穀堡"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "員林市警察故事館展覽",
-      "category": "文化中心活動",
-      "venue": "員林市（彰化縣）=",
-      "city": "彰化縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "http://viablog.okmall.tw/blogview.php?blogid=1667",
-      "organizer": "(中華民國)彰化縣員林市公所"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "鎮館之寶─古月井記碑常態展",
-      "category": "文化中心活動",
-      "venue": "彰化市古月民俗館",
-      "city": "彰化縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.changhua.gov.tw/RowContent/35",
-      "organizer": "(中華民國)彰化市古月民俗館"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "彰化縣縣史常態特展",
-      "category": "圖書館講座",
-      "venue": "彰化縣立圖書館",
-      "city": "彰化縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "http://www.bocach.gov.tw/subject/history/index.asp?act_id=4",
-      "organizer": "(中華民國)彰化縣文化局"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "蘭大弼根的故事常態展",
-      "category": "文化中心活動",
-      "venue": "彰化基督教醫院",
-      "city": "彰化縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://cchhmuseum.org/archive/index.php",
-      "organizer": "(中華民國)彰化基督教醫院"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "元清觀民俗文物常態特展",
-      "category": "文化中心活動",
-      "venue": "元清觀民藝館",
-      "city": "彰化縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.changhua.gov.tw/RowContent/140",
-      "organizer": "(中華民國)元清觀民藝館"
-    },
-    {
-      "event_date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "title": "彰化縣立圖書館-書道館常態特展",
-      "category": "圖書館講座",
-      "venue": "彰化縣立圖書館",
-      "city": "彰化縣",
-      "summary": "文化部開放資料 (展覽)",
-      "url": "https://www.bocach.gov.tw/cp.aspx?n=184",
-      "organizer": "(中華民國)彰化縣文化局"
+      "url": "https://openmuseum.tw/muse/exhibition/a48364631be89f440d2a2d9b9bcd0826",
+      "organizer": ""
     }
   ],
   "events": [
-    {
-      "date": "2026-12-04",
-      "title": "美國非農就業報告 (NFP)",
-      "category": "總經"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "美國 CPI 發布 (預估)",
-      "category": "CPI"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "台指期與選擇權結算",
-      "category": "期貨"
-    },
     {
       "date": "2027-01-01",
       "title": "美國非農就業報告 (NFP)",
       "category": "總經"
     },
     {
+      "date": "2027-01-13",
+      "title": "美國 CPI 發布 (預估)",
+      "category": "CPI"
+    },
+    {
       "date": "2027-01-20",
+      "title": "台指期與選擇權結算",
+      "category": "期貨"
+    },
+    {
+      "date": "2027-02-05",
+      "title": "美國非農就業報告 (NFP)",
+      "category": "總經"
+    },
+    {
+      "date": "2027-02-17",
       "title": "台指期與選擇權結算",
       "category": "期貨"
     }
