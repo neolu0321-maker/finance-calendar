@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T09:49:46.815401+08:00",
+  "generated_at": "2027-01-02T09:52:23.698830+08:00",
   "source": "github-actions",
   "wisdom": [
     {
-      "quote": "反過來想，總是反過來想。",
-      "author": "查理·蒙格",
-      "explanation": "思考投資問題時，不要只專注於如何獲得成功，更要優先思考哪些行為會導致失敗，並盡可能避開這些錯誤。",
-      "reminder": "在市場波動加劇時，先確保自己不會因為過度槓桿或盲目跟風而面臨毀滅性虧損，生存永遠比獲利更重要。",
-      "date": "2027-01-01"
+      "quote": "在別人貪婪時恐懼，在別人恐懼時貪婪。",
+      "author": "沃倫·巴菲特 (Warren Buffett)",
+      "explanation": "市場情緒往往會在極度樂觀與極度悲觀之間擺盪。當所有人都在盲目追高、無視風險時，通常意味著市場頂部不遠；相反地，當大眾陷入極度恐慌無差別拋售時，優質資產的長線投資價值便會浮現。",
+      "reminder": "保持獨立思考與充足的現金儲備，切忌在市場狂熱時加槓桿跟風衝進場。",
+      "date": "2027-01-02"
     }
   ],
   "activities": [
@@ -827,6 +827,17 @@
     },
     {
       "event_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "title": "心之所向Beyond the Compass──李承晏2027鋼琴獨奏會",
+      "category": "文化中心活動",
+      "venue": "涴莎藝術展演中心-藝術館A",
+      "city": "臺南市",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2117101107033649153",
+      "organizer": ""
+    },
+    {
+      "event_date": "2027-01-16",
       "end_date": "2027-02-27",
       "title": "「借景」林煒翔　LIN Wei-Hsiang: Borrowing Scenery",
       "category": "文化中心活動",
@@ -1310,6 +1321,17 @@
       "organizer": ""
     },
     {
+      "event_date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "title": "宜蘭搖擺到紐約!-蘭燈爵士團新年音樂會",
+      "category": "文化中心活動",
+      "venue": "宜蘭演藝廳",
+      "city": "宜蘭縣",
+      "summary": "文化部開放資料 (音樂戲劇)",
+      "url": "https://www.opentix.life/program/2117445150397403136",
+      "organizer": ""
+    },
+    {
       "event_date": "2027-01-02",
       "end_date": "2027-01-02",
       "title": "巔峰重逢 柴一與貝九",
@@ -1406,28 +1428,6 @@
       "city": "東區復",
       "summary": "文化部開放資料 (親子與綜合)",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSe7sOlb-qjvyLajOjESbmbVE5GLMdRJDTJC8rpS3RM0DNPQ8w/viewform",
-      "organizer": ""
-    },
-    {
-      "event_date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "title": "《戀戀40─陳明章現場作品四十年》新年音樂會",
-      "category": "文化中心活動",
-      "venue": "衛武營國家藝術文化中心音樂廳",
-      "city": "高雄市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2085334193336229889",
-      "organizer": ""
-    },
-    {
-      "event_date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "title": "《天織星光2》和諧之聲歌手新年音樂會",
-      "category": "文化中心活動",
-      "venue": "國家兩廳院演奏廳",
-      "city": "臺北市",
-      "summary": "文化部開放資料 (音樂戲劇)",
-      "url": "https://www.opentix.life/program/2112446898907934721",
       "organizer": ""
     },
     {
